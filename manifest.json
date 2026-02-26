@@ -1,0 +1,23 @@
+{
+  "name": "سیستم مدیریت فاکتور CNC LAND",
+  "short_name": "CNC LAND",
+  "description": "حسابداری و مدیریت فاکتورهای کارگاه ماشین‌کاری و طراحی",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#d8e4f0",
+  "theme_color": "#09111f",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
